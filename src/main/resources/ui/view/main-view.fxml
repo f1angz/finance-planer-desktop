@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.financeplanerdesktop.ui.controller.MainController"
+            styleClass="app-root">
+
+    <!-- LEFT: Sidebar -->
+    <left>
+        <VBox prefWidth="260" styleClass="sidebar">
+
+            <VBox spacing="4" styleClass="sidebar-header">
+                <padding>
+                    <Insets top="18" right="18" bottom="18" left="18"/>
+                </padding>
+
+                <Label text="Finance Tracker" styleClass="app-title"/>
+                <Label text="Личные финансы" styleClass="app-subtitle"/>
+            </VBox>
+
+            <Separator/>
+
+            <VBox spacing="8" styleClass="sidebar-nav">
+                <padding>
+                    <Insets top="12" right="12" bottom="12" left="12"/>
+                </padding>
+
+                <Button fx:id="dashboardBtn" text="Dashboard" styleClass="nav-button"/>
+                <Button fx:id="operationsBtn" text="Operations" styleClass="nav-button"/>
+                <Button text="Categories" styleClass="nav-button" disable="true"/>
+                <Button text="Plans/Limits" styleClass="nav-button" disable="true"/>
+                <Button text="Goals &amp; Debts" styleClass="nav-button" disable="true"/>
+                <Button text="Settings" styleClass="nav-button" disable="true"/>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <HBox spacing="10" styleClass="sidebar-profile">
+                <padding>
+                    <Insets top="14" right="14" bottom="14" left="14"/>
+                </padding>
+
+                <Label text="ИП" styleClass="avatar"/>
+                <VBox>
+                    <Label text="Иван Петров" styleClass="profile-name"/>
+                    <Label text="ivan@example.com" styleClass="profile-email"/>
+                </VBox>
+            </HBox>
+
+        </VBox>
+    </left>
+
+    <!-- TOP: Header -->
+    <top>
+        <HBox spacing="12" styleClass="header">
+            <padding>
+                <Insets top="14" right="14" bottom="14" left="14"/>
+            </padding>
+
+            <TextField fx:id="searchField" promptText="Поиск операций, категорий..." styleClass="search"/>
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button fx:id="addOperationBtn" text="+ Добавить операцию" styleClass="primary"/>
+            <Button text="🔔" styleClass="icon-btn"/>
+            <Button text="👤" styleClass="icon-btn"/>
+        </HBox>
+    </top>
+
+    <!-- CENTER: Content -->
+    <center>
+        <StackPane fx:id="contentPane" styleClass="content"/>
+    </center>
+
+</BorderPane>

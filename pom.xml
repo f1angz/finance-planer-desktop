@@ -134,7 +134,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                org.example.financeplanerdesktop/org.example.financeplanerdesktop.HelloApplication
+                                org.example.financeplanerdesktop.app.App
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
