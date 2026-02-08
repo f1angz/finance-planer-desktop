@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="org.example.financeplanerdesktop.ui.controller.RegisterController"
+           styleClass="auth-root">
+
+    <VBox alignment="CENTER" spacing="24">
+
+        <VBox alignment="CENTER" spacing="8">
+            <Label text="💳" styleClass="logo"/>
+            <Label text="Finance Tracker" styleClass="title"/>
+            <Label text="Создайте аккаунт для начала работы" styleClass="subtitle"/>
+        </VBox>
+
+        <VBox spacing="16" styleClass="auth-card">
+            <padding>
+                <Insets top="24" right="24" bottom="24" left="24"/>
+            </padding>
+
+            <VBox spacing="6">
+                <Label text="Имя" styleClass="field-label"/>
+                <TextField promptText="Иван Петров"/>
+            </VBox>
+
+            <VBox spacing="6">
+                <Label text="Email" styleClass="field-label"/>
+                <TextField promptText="ivan@example.com"/>
+            </VBox>
+
+            <VBox spacing="6">
+                <Label text="Пароль" styleClass="field-label"/>
+                <PasswordField/>
+            </VBox>
+
+            <VBox spacing="6">
+                <Label text="Подтвердите пароль" styleClass="field-label"/>
+                <PasswordField/>
+            </VBox>
+
+            <Button text="Зарегистрироваться" styleClass="primary-btn"/>
+
+            <HBox alignment="CENTER">
+                <Label text="Уже есть аккаунт? "/>
+                <Hyperlink text="Войти"/>
+            </HBox>
+        </VBox>
+
+    </VBox>
+</StackPane>

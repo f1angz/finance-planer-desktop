@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.image.ImageView?>
+<StackPane xmlns="http://javafx.com/javafx/17"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="org.example.financeplanerdesktop.ui.controller.LoginController"
+           styleClass="auth-root">
+
+    <!-- Центрирование -->
+    <VBox alignment="CENTER" spacing="24">
+
+        <!-- Заголовок -->
+        <VBox spacing="12" alignment="CENTER">
+            <ImageView fx:id="logo"
+                       fitWidth="48"
+                       fitHeight="48"
+                       preserveRatio="true"/>
+
+            <Label text="Finance Tracker" styleClass="title"/>
+            <Label text="Добро пожаловать обратно" styleClass="subtitle"/>
+        </VBox>
+
+
+        <!-- Карточка -->
+        <VBox spacing="16" styleClass="auth-card" maxWidth="380">
+            <padding>
+                <Insets top="24" right="24" bottom="24" left="24"/>
+            </padding>
+
+            <VBox spacing="6">
+                <Label text="Email" styleClass="field-label"/>
+                <TextField promptText="ivan@example.com" maxWidth="320"/>
+            </VBox>
+
+            <VBox spacing="6">
+                <Label text="Пароль" styleClass="field-label"/>
+                <PasswordField maxWidth="320"/>
+            </VBox>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <CheckBox text="Запомнить меня"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Hyperlink text="Забыли пароль?"/>
+            </HBox>
+
+            <Button text="Войти" styleClass="primary-btn" maxWidth="320"/>
+
+            <HBox alignment="CENTER">
+                <Label text="Нет аккаунта? "/>
+                <Hyperlink text="Зарегистрироваться"/>
+            </HBox>
+        </VBox>
+
+    </VBox>
+</StackPane>
+

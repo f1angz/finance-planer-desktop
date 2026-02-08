@@ -12,7 +12,9 @@ public class Navigator {
 
     private final Map<String, String> routes = Map.of(
             "dashboard", "/ui/view/dashboard.fxml",
-            "operations", "/ui/view/operations.fxml"
+            "operations", "/ui/view/operations.fxml",
+            "login", "/ui/view/login.fxml",
+            "register", "/ui/view/register.fxml"
     );
 
     public void setContentHost(StackPane contentHost) {

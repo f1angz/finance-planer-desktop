@@ -1,6 +1,7 @@
 .app-root {
     -fx-background-color: #F6F8FB;
-    -fx-font-family: "Inter", "Segoe UI", "Arial";
+    -fx-font-family: "Arimo";
+    -fx-font-size: "14px";
 }
 
 .sidebar {
